@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Environment variables (API keys, DB passwords, etc.)
+.env
+.env.local
+.env.development
+.env.production
+
+# Build folders
+/frontend/build
+/frontend/dist
+/backend/dist
+
+# Logs
+logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.nvmrc
+
+# Docker (if you use it later)
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.temp
